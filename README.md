@@ -1,18 +1,43 @@
-## Getting Started
+## Datos del estudiante
+-**Nombre:** Andres Zuñiga
+-**Curso:** Estructura de datos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+---
 
-## Folder Structure
+## 1. Implementacion de estructuras dinamicas lineales
+ -**Fecha:** 15/06/2026
+ ## Descripcion
+ Durante esta actividad las siguientes se realizaron distintas actividades con relacion a llamados recursivos
 
-The workspace contains two folders by default, where:
+## Implementacion Codigo
+![Captura de imagen](/assets/Screenshot%202026-06-15%20at%208.23.17 AM.png)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Salida en consola
+![Captura de imagen](/assets/Screenshot%202026-06-15%20at%208.19.18 AM.png)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+# Ejercicio 1
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+**Escribe una funcion recursiva que calcula la suma de todos lo numeors enteros consecutivos dese 1 hasta un numero dado n.**
 
-## Dependency Management
+## Implementacion Codigo
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+![Captura de imagen](/assets/Screenshot%202026-06-15%20at%208.19.07 AM.png)
+
+## Salida en consola
+
+![Captura de imagen](/assets/Screenshot%202026-06-15%20at%208.24.18 AM.png)
+
+# Ejercicio 2
+
+**Potencia de numero: Escribre una funcion recursiva que calcule la potencia de un numero base elevado a un exponente entero.**
+
+## Implementacion Codigo
+
+![Captura de imagen](/assets/Screenshot%202026-06-15%20at%208.19.03 AM.png)
+
+## Salida en consola
+
+![Captura de imagen](/assets/Screenshot%202026-06-15%20at%208.24.23 AM.png)
+
+
+
